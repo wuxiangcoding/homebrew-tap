@@ -1,6 +1,6 @@
 cask "displayspan" do
-  version "1.4.2,25"
-  sha256 "626802c5595dc9675b91b527e7869c9657be3b8644efd383b2a0a1ce887613da"
+  version "1.4.3,26"
+  sha256 "a22cfc98b0fe7913819b0b7f16782346b9521353e7d9f73b035d624257981ed6"
 
   url "https://displayspan.app/downloads/DisplaySpan-#{version.csv.first}-#{version.csv.second}.dmg"
   name "DisplaySpan"
